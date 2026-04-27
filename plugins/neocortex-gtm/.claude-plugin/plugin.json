@@ -1,0 +1,9 @@
+{
+  "name": "neocortex-gtm",
+  "version": "0.1.0",
+  "description": "Neocortex GTM skills for Neo's Sales, PMM and Customer Success teams. Reads the GTM Operating System (Briefs, voice patterns, team playbooks) and drafts launch artefacts and pre-call briefs. All outputs are drafts for human review.",
+  "author": {
+    "name": "Neo Intelligence — Jono Gregory"
+  },
+  "keywords": ["gtm", "sales", "pmm", "customer-success", "launch", "neo-intelligence"]
+}

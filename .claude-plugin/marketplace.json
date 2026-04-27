@@ -1,0 +1,15 @@
+{
+  "name": "neo-plugins",
+  "owner": {
+    "name": "Neo Intelligence",
+    "email": "jonathan.gregory@neointelligence.com.au"
+  },
+  "plugins": [
+    {
+      "name": "neocortex-gtm",
+      "source": "./plugins/neocortex-gtm",
+      "description": "GTM skills for Sales, PMM and Customer Success. Reads the GTM Operating System from Confluence and drafts launch artefacts and pre-call briefs.",
+      "version": "0.1.0"
+    }
+  ]
+}
